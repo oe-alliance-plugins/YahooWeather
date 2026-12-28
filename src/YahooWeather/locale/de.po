@@ -1,0 +1,199 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: YahooWeather\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 14:59+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "About Yahoo Weather"
+msgstr "Über Yahoo Wetter"
+
+msgid "Authors"
+msgstr "Autoren"
+
+msgid "Change between the large and the compact view"
+msgstr "Zwischen großer und kompakter Ansicht wechseln"
+
+msgid "Clear"
+msgstr "Klar"
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "Cloudy"
+msgstr "Bewölkt"
+
+msgid "Cold"
+msgstr "Kalt"
+
+msgid "Compact view"
+msgstr "Kompakt"
+
+msgid "Feels like"
+msgstr "Gefühlt"
+
+msgid "Fog"
+msgstr "Nebel"
+
+msgid "Freezing rain"
+msgstr "Gefrierender Regen"
+
+msgid "Haze"
+msgstr "Dunst"
+
+msgid "Hot"
+msgstr "Heiß"
+
+msgid "Humidity"
+msgstr "Luftfeuchtigkeit"
+
+msgid "Ice"
+msgstr "Eis"
+
+msgid "Intermittent clouds"
+msgstr "Zeitweise bewölkt"
+
+msgid "Large view"
+msgstr "Groß"
+
+msgid "License"
+msgstr "Lizenz"
+
+msgid "Mostly clear"
+msgstr "Meist klar"
+
+msgid "Mostly cloudy"
+msgstr "Stark bewölkt"
+
+msgid "Mostly sunny"
+msgstr "Meist sonnig"
+
+msgid "No town found."
+msgstr "Kein Ort gefunden."
+
+msgid "Overcast"
+msgstr "Trüb"
+
+msgid "Partly cloudy"
+msgstr "Teilweise bewölkt"
+
+msgid "Partly sunny"
+msgstr "Heiter bis wolkig"
+
+msgid "Pressure"
+msgstr "Luftdruck"
+
+msgid "Rain"
+msgstr "Regen"
+
+msgid "Rain and snow"
+msgstr "Regen und Schnee"
+
+msgid "Retrieving data ..."
+msgstr "Daten werden geladen ..."
+
+msgid "Scattered showers"
+msgstr "Vereinzelte Schauer"
+
+msgid "Scattered thunderstorms"
+msgstr "Vereinzelte Gewitter"
+
+msgid "Select the town"
+msgstr "Ort auswählen"
+
+msgid "Select your town with the green key."
+msgstr "Ort mit der grünen Taste auswählen."
+
+msgid "Showers"
+msgstr "Schauer"
+
+msgid "Sleet"
+msgstr "Schneeregen"
+
+msgid "Snow"
+msgstr "Schnee"
+
+msgid "Snow flurries"
+msgstr "Schneeschauer"
+
+msgid "Source code"
+msgstr "Quellcode"
+
+msgid "Sunny"
+msgstr "Sonnig"
+
+msgid "Sunrise"
+msgstr "Sonnenaufgang"
+
+msgid "Sunset"
+msgstr "Sonnenuntergang"
+
+msgid "Thanks to"
+msgstr "Dank an"
+
+msgid "Thunderstorms"
+msgstr "Gewitter"
+
+msgid "Today"
+msgstr "Heute"
+
+msgid "Tomorrow"
+msgstr "Morgen"
+
+msgid "Town"
+msgstr "Ort"
+
+msgid "Town or postcode:"
+msgstr "Ort oder Postleitzahl:"
+
+msgid "UV index"
+msgstr "UV-Index"
+
+#, python-format
+msgid "Updated: %s"
+msgstr "Stand: %s"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Visibility"
+msgstr "Sichtweite"
+
+msgid "Weather data"
+msgstr "Wetterdaten"
+
+msgid "Weather forecast for 10 days"
+msgstr "Wettervorhersage für 10 Tage"
+
+msgid "Wind"
+msgstr "Wind"
+
+msgid "Windy"
+msgstr "Windig"
+
+msgid "Yahoo Weather"
+msgstr "Yahoo Wetter"
+
+msgid "Yahoo could not be reached."
+msgstr "Yahoo ist nicht erreichbar."
+
+msgid "Yahoo sent no usable data."
+msgstr "Yahoo hat keine brauchbaren Daten geliefert."
+
+#, python-format
+msgid ""
+"Yahoo shows the weather of another town: %s\n"
+"\n"
+"Please search with the postcode of your town."
+msgstr ""
+"Yahoo zeigt das Wetter eines anderen Ortes: %s\n"
+"\n"
+"Bitte mit der Postleitzahl des Ortes suchen."

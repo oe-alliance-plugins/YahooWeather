@@ -1,0 +1,196 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: YahooWeather\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 14:59+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "About Yahoo Weather"
+msgstr ""
+
+msgid "Authors"
+msgstr ""
+
+msgid "Change between the large and the compact view"
+msgstr ""
+
+msgid "Clear"
+msgstr "Acik"
+
+msgid "Close"
+msgstr ""
+
+msgid "Cloudy"
+msgstr "Bulutlu"
+
+msgid "Cold"
+msgstr ""
+
+msgid "Compact view"
+msgstr ""
+
+msgid "Feels like"
+msgstr ""
+
+msgid "Fog"
+msgstr "Sis"
+
+msgid "Freezing rain"
+msgstr ""
+
+msgid "Haze"
+msgstr "Haze"
+
+msgid "Hot"
+msgstr ""
+
+msgid "Humidity"
+msgstr "Nem"
+
+msgid "Ice"
+msgstr ""
+
+msgid "Intermittent clouds"
+msgstr ""
+
+msgid "Large view"
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Mostly clear"
+msgstr "Acik Hava"
+
+msgid "Mostly cloudy"
+msgstr "Çok Bulutlu"
+
+msgid "Mostly sunny"
+msgstr "çoğunlukla Güneşli"
+
+msgid "No town found."
+msgstr ""
+
+msgid "Overcast"
+msgstr ""
+
+msgid "Partly cloudy"
+msgstr "Parçalı bulutlu"
+
+msgid "Partly sunny"
+msgstr ""
+
+msgid "Pressure"
+msgstr "Basınç"
+
+msgid "Rain"
+msgstr "Yağmur"
+
+msgid "Rain and snow"
+msgstr ""
+
+msgid "Retrieving data ..."
+msgstr ""
+
+msgid "Scattered showers"
+msgstr ""
+
+msgid "Scattered thunderstorms"
+msgstr "Dağınık Fırtınalar"
+
+msgid "Select the town"
+msgstr ""
+
+msgid "Select your town with the green key."
+msgstr ""
+
+msgid "Showers"
+msgstr "Sağanak"
+
+msgid "Sleet"
+msgstr ""
+
+msgid "Snow"
+msgstr "Kar"
+
+msgid "Snow flurries"
+msgstr ""
+
+msgid "Source code"
+msgstr ""
+
+msgid "Sunny"
+msgstr "Güneşli"
+
+msgid "Sunrise"
+msgstr "Gündoğumu"
+
+msgid "Sunset"
+msgstr "Gün batımı"
+
+msgid "Thanks to"
+msgstr ""
+
+msgid "Thunderstorms"
+msgstr "Gök Gürültülü"
+
+msgid "Today"
+msgstr ""
+
+msgid "Tomorrow"
+msgstr ""
+
+msgid "Town"
+msgstr ""
+
+msgid "Town or postcode:"
+msgstr ""
+
+msgid "UV index"
+msgstr ""
+
+#, python-format
+msgid "Updated: %s"
+msgstr ""
+
+msgid "Version"
+msgstr ""
+
+msgid "Visibility"
+msgstr "Görüş mesafesi"
+
+msgid "Weather data"
+msgstr ""
+
+msgid "Weather forecast for 10 days"
+msgstr ""
+
+msgid "Wind"
+msgstr ""
+
+msgid "Windy"
+msgstr ""
+
+msgid "Yahoo Weather"
+msgstr "Yahoo Hava Durumu"
+
+msgid "Yahoo could not be reached."
+msgstr ""
+
+msgid "Yahoo sent no usable data."
+msgstr ""
+
+#, python-format
+msgid ""
+"Yahoo shows the weather of another town: %s\n"
+"\n"
+"Please search with the postcode of your town."
+msgstr ""

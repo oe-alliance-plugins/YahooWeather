@@ -1,0 +1,196 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: YahooWeather\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 14:59+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "About Yahoo Weather"
+msgstr ""
+
+msgid "Authors"
+msgstr ""
+
+msgid "Change between the large and the compact view"
+msgstr ""
+
+msgid "Clear"
+msgstr "Sereno"
+
+msgid "Close"
+msgstr ""
+
+msgid "Cloudy"
+msgstr "Nuvoloso"
+
+msgid "Cold"
+msgstr ""
+
+msgid "Compact view"
+msgstr ""
+
+msgid "Feels like"
+msgstr ""
+
+msgid "Fog"
+msgstr "Nebbia"
+
+msgid "Freezing rain"
+msgstr ""
+
+msgid "Haze"
+msgstr "Foschia"
+
+msgid "Hot"
+msgstr ""
+
+msgid "Humidity"
+msgstr "Umidità"
+
+msgid "Ice"
+msgstr ""
+
+msgid "Intermittent clouds"
+msgstr ""
+
+msgid "Large view"
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Mostly clear"
+msgstr "Prevalentemente sereno"
+
+msgid "Mostly cloudy"
+msgstr "Prevalentemente nuvoloso"
+
+msgid "Mostly sunny"
+msgstr "Prevalentemente soleggiato"
+
+msgid "No town found."
+msgstr ""
+
+msgid "Overcast"
+msgstr ""
+
+msgid "Partly cloudy"
+msgstr "Parzialmente nuvoloso"
+
+msgid "Partly sunny"
+msgstr ""
+
+msgid "Pressure"
+msgstr "Pressione"
+
+msgid "Rain"
+msgstr "Pioggia"
+
+msgid "Rain and snow"
+msgstr ""
+
+msgid "Retrieving data ..."
+msgstr ""
+
+msgid "Scattered showers"
+msgstr ""
+
+msgid "Scattered thunderstorms"
+msgstr "Temporali sparsi"
+
+msgid "Select the town"
+msgstr ""
+
+msgid "Select your town with the green key."
+msgstr ""
+
+msgid "Showers"
+msgstr "Acquazzoni"
+
+msgid "Sleet"
+msgstr ""
+
+msgid "Snow"
+msgstr "Neve"
+
+msgid "Snow flurries"
+msgstr ""
+
+msgid "Source code"
+msgstr ""
+
+msgid "Sunny"
+msgstr "Soleggiato"
+
+msgid "Sunrise"
+msgstr "Alba"
+
+msgid "Sunset"
+msgstr "Tramonto"
+
+msgid "Thanks to"
+msgstr ""
+
+msgid "Thunderstorms"
+msgstr "Temporali"
+
+msgid "Today"
+msgstr ""
+
+msgid "Tomorrow"
+msgstr ""
+
+msgid "Town"
+msgstr ""
+
+msgid "Town or postcode:"
+msgstr ""
+
+msgid "UV index"
+msgstr ""
+
+#, python-format
+msgid "Updated: %s"
+msgstr ""
+
+msgid "Version"
+msgstr ""
+
+msgid "Visibility"
+msgstr "Visibilità"
+
+msgid "Weather data"
+msgstr ""
+
+msgid "Weather forecast for 10 days"
+msgstr ""
+
+msgid "Wind"
+msgstr "Vento"
+
+msgid "Windy"
+msgstr ""
+
+msgid "Yahoo Weather"
+msgstr "Yahoo Meteo"
+
+msgid "Yahoo could not be reached."
+msgstr ""
+
+msgid "Yahoo sent no usable data."
+msgstr ""
+
+#, python-format
+msgid ""
+"Yahoo shows the weather of another town: %s\n"
+"\n"
+"Please search with the postcode of your town."
+msgstr ""
