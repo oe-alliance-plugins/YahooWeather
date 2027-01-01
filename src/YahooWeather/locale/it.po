@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: YahooWeather\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-28 14:59+0100\n"
+"POT-Creation-Date: 2027-01-01 20:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -28,9 +28,6 @@ msgstr "Aggiornamento automatico"
 
 msgid "By language"
 msgstr "Secondo la lingua"
-
-msgid "Cancel"
-msgstr "Annulla"
 
 msgid "Change between the large and the compact view"
 msgstr "Passa dalla vista grande a quella compatta e viceversa"
@@ -83,6 +80,9 @@ msgstr "Ultima usata"
 msgid "License"
 msgstr "Licenza"
 
+msgid "Load the weather again after this time while the plugin is open."
+msgstr "Ricarica il meteo dopo questo intervallo mentre il plugin è aperto."
+
 msgid "Mostly clear"
 msgstr "Prevalentemente sereno"
 
@@ -119,9 +119,6 @@ msgstr "Pioggia e neve"
 msgid "Retrieving data ..."
 msgstr "Recupero dati ..."
 
-msgid "Save"
-msgstr "Salva"
-
 msgid "Scattered showers"
 msgstr "Rovesci sparsi"
 
@@ -137,8 +134,11 @@ msgstr "Seleziona la città con il tasto verde."
 msgid "Settings"
 msgstr "Impostazioni"
 
-msgid "Show in the extensions menu"
-msgstr "Mostra nel menu Estensioni"
+msgid "Show in the extensions menu *"
+msgstr "Mostra nel menu Estensioni *"
+
+msgid "Show the plugin in the extensions menu too, not only in the plugin browser."
+msgstr "Mostra il plugin anche nel menu Estensioni, non solo nell'elenco dei plugin."
 
 msgid "Showers"
 msgstr "Acquazzoni"
@@ -167,6 +167,9 @@ msgstr "Tramonto"
 msgid "Thanks to"
 msgstr "Grazie a"
 
+msgid "The view that is shown when the plugin is opened."
+msgstr "La vista mostrata all'apertura del plugin."
+
 msgid "Thunderstorms"
 msgstr "Temporali"
 
@@ -187,6 +190,9 @@ msgstr "Indice UV"
 
 msgid "Units"
 msgstr "Unità di misura"
+
+msgid "Units of the temperature and the wind. With Fahrenheit or miles the names of the towns are in English."
+msgstr "Unità di temperatura e vento. Con Fahrenheit o miglia i nomi delle città sono in inglese."
 
 #, python-format
 msgid "Updated: %s"

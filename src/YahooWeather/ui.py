@@ -1,7 +1,8 @@
 from os.path import join
 from urllib.error import HTTPError
-from enigma import eTimer
 from twisted.internet.threads import deferToThread
+
+from enigma import eTimer
 
 from Components.ActionMap import HelpableActionMap
 from Components.config import config
@@ -44,6 +45,7 @@ class YahooWeather(Screen, HelpableScreen):
 		self.weather = weather
 		self.error = ""
 		self.loading = False
+		self.unitsChanged = False  # The units were changed during a request.
 		self.refreshTimer = eTimer()
 		self.refreshTimer.callback.append(self.refresh)
 		# Rows of widgets: prefix, number of rows, then the name of each widget with its key in the weather.
@@ -195,6 +197,8 @@ class YahooWeather(Screen, HelpableScreen):
 			if request == self.request:
 				self.loading = False
 				callback(result)
+				if self.unitsChanged and not self.loading:  # The callback can start the next request.
+					self.reloadUnits()
 
 		def failed(failure):
 			print(f"[YahooWeather] Error: {failure.getTraceback()}")
@@ -257,7 +261,7 @@ class YahooWeather(Screen, HelpableScreen):
 	def changeView(self):
 		config.plugins.YahooWeather.compactskin.value = not self.compact
 		config.plugins.YahooWeather.compactskin.save()
-		self.close("view", self.weather)
+		self.close("view", None if self.unitsChanged else self.weather)
 
 	def showAbout(self):
 		from .about import YahooWeatherAbout  # Only loaded when it is opened.
@@ -269,12 +273,23 @@ class YahooWeather(Screen, HelpableScreen):
 		from .settings import YahooWeatherSetup  # Only loaded when it is opened.
 		units = config.plugins.YahooWeather.units.value
 
-		def closed(*args):
+		def closed(recursive=False, *args):
+			if recursive:  # A long press on EXIT closes all screens.
+				self.close()
+				return
 			self.startTimer()
 			if units != config.plugins.YahooWeather.units.value:
-				self.loadWeather()
+				if self.loading:  # It can be a new town, do not replace that request.
+					self.unitsChanged = True
+				else:
+					self.reloadUnits()
 
 		self.session.openWithCallback(closed, YahooWeatherSetup)
+
+	def reloadUnits(self):
+		self.unitsChanged = False
+		self.weather = None  # It has the old units, the other view must not take it over.
+		self.loadWeather()
 
 	# Selection of the town.
 

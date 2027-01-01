@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: YahooWeather\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-28 14:59+0100\n"
+"POT-Creation-Date: 2027-01-01 20:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -28,9 +28,6 @@ msgstr "Automatische Aktualisierung"
 
 msgid "By language"
 msgstr "Nach Sprache"
-
-msgid "Cancel"
-msgstr "Abbrechen"
 
 msgid "Change between the large and the compact view"
 msgstr "Zwischen großer und kompakter Ansicht wechseln"
@@ -83,6 +80,9 @@ msgstr "Zuletzt verwendet"
 msgid "License"
 msgstr "Lizenz"
 
+msgid "Load the weather again after this time while the plugin is open."
+msgstr "Lädt das Wetter nach dieser Zeit neu, solange das Plugin geöffnet ist."
+
 msgid "Mostly clear"
 msgstr "Meist klar"
 
@@ -119,9 +119,6 @@ msgstr "Regen und Schnee"
 msgid "Retrieving data ..."
 msgstr "Daten werden geladen ..."
 
-msgid "Save"
-msgstr "Speichern"
-
 msgid "Scattered showers"
 msgstr "Vereinzelte Schauer"
 
@@ -137,8 +134,11 @@ msgstr "Ort mit der grünen Taste auswählen."
 msgid "Settings"
 msgstr "Einstellungen"
 
-msgid "Show in the extensions menu"
-msgstr "Im Erweiterungsmenü anzeigen"
+msgid "Show in the extensions menu *"
+msgstr "Im Erweiterungsmenü anzeigen *"
+
+msgid "Show the plugin in the extensions menu too, not only in the plugin browser."
+msgstr "Zeigt das Plugin auch im Erweiterungsmenü, nicht nur in der Plugin-Übersicht."
 
 msgid "Showers"
 msgstr "Schauer"
@@ -167,6 +167,9 @@ msgstr "Sonnenuntergang"
 msgid "Thanks to"
 msgstr "Dank an"
 
+msgid "The view that is shown when the plugin is opened."
+msgstr "Die Ansicht, die beim Öffnen des Plugins gezeigt wird."
+
 msgid "Thunderstorms"
 msgstr "Gewitter"
 
@@ -187,6 +190,9 @@ msgstr "UV-Index"
 
 msgid "Units"
 msgstr "Einheiten"
+
+msgid "Units of the temperature and the wind. With Fahrenheit or miles the names of the towns are in English."
+msgstr "Einheiten für Temperatur und Wind. Mit Fahrenheit oder Meilen sind die Namen der Orte englisch."
 
 #, python-format
 msgid "Updated: %s"

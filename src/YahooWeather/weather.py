@@ -87,8 +87,8 @@ class YahooClient:
 		return f"{number} %" if number else ""
 
 	def clock(self, text):
-		"""The English pages have "8:17 AM", only the page for the USA keeps that. No strptime: its %p needs a language with AM and PM."""
-		if self.edition != "en-us":
+		"""The English pages have "8:17 AM", only a box in English (US) keeps that. No strptime: its %p needs a language with AM and PM."""
+		if config.osd.language.value != "en_US":
 			match = search(r"^(\d+)(?::(\d+))?\s*([ap])\.?m", text, IGNORECASE)
 			if match:
 				hour = int(match.group(1)) % 12 + (12 if match.group(3) in "pP" else 0)

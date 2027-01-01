@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: YahooWeather\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-28 14:59+0100\n"
+"POT-Creation-Date: 2027-01-01 20:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,9 +27,6 @@ msgid "Automatic update"
 msgstr ""
 
 msgid "By language"
-msgstr ""
-
-msgid "Cancel"
 msgstr ""
 
 msgid "Change between the large and the compact view"
@@ -83,6 +80,9 @@ msgstr ""
 msgid "License"
 msgstr ""
 
+msgid "Load the weather again after this time while the plugin is open."
+msgstr ""
+
 msgid "Mostly clear"
 msgstr "Acik Hava"
 
@@ -119,9 +119,6 @@ msgstr ""
 msgid "Retrieving data ..."
 msgstr ""
 
-msgid "Save"
-msgstr ""
-
 msgid "Scattered showers"
 msgstr ""
 
@@ -137,7 +134,10 @@ msgstr ""
 msgid "Settings"
 msgstr ""
 
-msgid "Show in the extensions menu"
+msgid "Show in the extensions menu *"
+msgstr ""
+
+msgid "Show the plugin in the extensions menu too, not only in the plugin browser."
 msgstr ""
 
 msgid "Showers"
@@ -167,6 +167,9 @@ msgstr "Gün batımı"
 msgid "Thanks to"
 msgstr ""
 
+msgid "The view that is shown when the plugin is opened."
+msgstr ""
+
 msgid "Thunderstorms"
 msgstr "Gök Gürültülü"
 
@@ -186,6 +189,9 @@ msgid "UV index"
 msgstr ""
 
 msgid "Units"
+msgstr ""
+
+msgid "Units of the temperature and the wind. With Fahrenheit or miles the names of the towns are in English."
 msgstr ""
 
 #, python-format
