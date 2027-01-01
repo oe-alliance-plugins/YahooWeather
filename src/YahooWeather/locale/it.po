@@ -14,58 +14,58 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "About Yahoo Weather"
-msgstr ""
+msgstr "Informazioni su Yahoo Meteo"
 
 msgid "Authors"
-msgstr ""
+msgstr "Autori"
 
 msgid "Change between the large and the compact view"
-msgstr ""
+msgstr "Passa dalla vista grande a quella compatta e viceversa"
 
 msgid "Clear"
 msgstr "Sereno"
 
 msgid "Close"
-msgstr ""
+msgstr "Chiudi"
 
 msgid "Cloudy"
 msgstr "Nuvoloso"
 
 msgid "Cold"
-msgstr ""
+msgstr "Freddo"
 
 msgid "Compact view"
-msgstr ""
+msgstr "Vista compatta"
 
 msgid "Feels like"
-msgstr ""
+msgstr "Percepita"
 
 msgid "Fog"
 msgstr "Nebbia"
 
 msgid "Freezing rain"
-msgstr ""
+msgstr "Pioggia gelata"
 
 msgid "Haze"
 msgstr "Foschia"
 
 msgid "Hot"
-msgstr ""
+msgstr "Caldo"
 
 msgid "Humidity"
 msgstr "Umidità"
 
 msgid "Ice"
-msgstr ""
+msgstr "Ghiaccio"
 
 msgid "Intermittent clouds"
-msgstr ""
+msgstr "Nubi intermittenti"
 
 msgid "Large view"
-msgstr ""
+msgstr "Vista grande"
 
 msgid "License"
-msgstr ""
+msgstr "Licenza"
 
 msgid "Mostly clear"
 msgstr "Prevalentemente sereno"
@@ -77,16 +77,16 @@ msgid "Mostly sunny"
 msgstr "Prevalentemente soleggiato"
 
 msgid "No town found."
-msgstr ""
+msgstr "Nessuna città trovata."
 
 msgid "Overcast"
-msgstr ""
+msgstr "Coperto"
 
 msgid "Partly cloudy"
 msgstr "Parzialmente nuvoloso"
 
 msgid "Partly sunny"
-msgstr ""
+msgstr "Parzialmente soleggiato"
 
 msgid "Pressure"
 msgstr "Pressione"
@@ -95,37 +95,37 @@ msgid "Rain"
 msgstr "Pioggia"
 
 msgid "Rain and snow"
-msgstr ""
+msgstr "Pioggia e neve"
 
 msgid "Retrieving data ..."
-msgstr ""
+msgstr "Recupero dati ..."
 
 msgid "Scattered showers"
-msgstr ""
+msgstr "Rovesci sparsi"
 
 msgid "Scattered thunderstorms"
 msgstr "Temporali sparsi"
 
 msgid "Select the town"
-msgstr ""
+msgstr "Seleziona la città"
 
 msgid "Select your town with the green key."
-msgstr ""
+msgstr "Seleziona la città con il tasto verde."
 
 msgid "Showers"
 msgstr "Acquazzoni"
 
 msgid "Sleet"
-msgstr ""
+msgstr "Nevischio"
 
 msgid "Snow"
 msgstr "Neve"
 
 msgid "Snow flurries"
-msgstr ""
+msgstr "Deboli nevicate"
 
 msgid "Source code"
-msgstr ""
+msgstr "Codice sorgente"
 
 msgid "Sunny"
 msgstr "Soleggiato"
@@ -137,56 +137,56 @@ msgid "Sunset"
 msgstr "Tramonto"
 
 msgid "Thanks to"
-msgstr ""
+msgstr "Grazie a"
 
 msgid "Thunderstorms"
 msgstr "Temporali"
 
 msgid "Today"
-msgstr ""
+msgstr "Oggi"
 
 msgid "Tomorrow"
-msgstr ""
+msgstr "Domani"
 
 msgid "Town"
-msgstr ""
+msgstr "Città"
 
 msgid "Town or postcode:"
-msgstr ""
+msgstr "Città o CAP:"
 
 msgid "UV index"
-msgstr ""
+msgstr "Indice UV"
 
 #, python-format
 msgid "Updated: %s"
-msgstr ""
+msgstr "Aggiornato: %s"
 
 msgid "Version"
-msgstr ""
+msgstr "Versione"
 
 msgid "Visibility"
 msgstr "Visibilità"
 
 msgid "Weather data"
-msgstr ""
+msgstr "Dati meteo"
 
 msgid "Weather forecast for 10 days"
-msgstr ""
+msgstr "Previsioni meteo per 10 giorni"
 
 msgid "Wind"
 msgstr "Vento"
 
 msgid "Windy"
-msgstr ""
+msgstr "Ventoso"
 
 msgid "Yahoo Weather"
 msgstr "Yahoo Meteo"
 
 msgid "Yahoo could not be reached."
-msgstr ""
+msgstr "Impossibile raggiungere Yahoo."
 
 msgid "Yahoo sent no usable data."
-msgstr ""
+msgstr "Yahoo non ha inviato dati utilizzabili."
 
 #, python-format
 msgid ""
@@ -194,3 +194,6 @@ msgid ""
 "\n"
 "Please search with the postcode of your town."
 msgstr ""
+"Yahoo mostra il meteo di un'altra città: %s\n"
+"\n"
+"Cerca usando il CAP della tua città."
