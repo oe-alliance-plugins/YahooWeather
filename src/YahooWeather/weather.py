@@ -31,7 +31,12 @@ class YahooClient:
 
 	def getEdition(self):
 		language = config.osd.language.value
-		if language == "en_US":
+		units = config.plugins.YahooWeather.units.value
+		if units in ("en-us", "en-gb"):  # Yahoo ties the units to the page.
+			edition = units
+		elif units == "metric":
+			edition = self.OWN_TEXTS.get(language[:2], "en-ca")
+		elif language == "en_US":
 			edition = "en-us"  # Fahrenheit and miles.
 		elif language == "en_GB":
 			edition = "en-gb"  # Celsius and miles.

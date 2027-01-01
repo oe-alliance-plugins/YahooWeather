@@ -1,5 +1,6 @@
 from os.path import join
 from urllib.error import HTTPError
+from enigma import eTimer
 from twisted.internet.threads import deferToThread
 
 from Components.ActionMap import HelpableActionMap
@@ -42,6 +43,9 @@ class YahooWeather(Screen, HelpableScreen):
 		self.setTitle(_("Yahoo Weather"))
 		self.weather = weather
 		self.error = ""
+		self.loading = False
+		self.refreshTimer = eTimer()
+		self.refreshTimer.callback.append(self.refresh)
 		# Rows of widgets: prefix, number of rows, then the name of each widget with its key in the weather.
 		days = (("day", "day"), ("dayText", "text"), ("dayHigh", "high"), ("dayLow", "low"))
 		if self.compact:
@@ -66,7 +70,7 @@ class YahooWeather(Screen, HelpableScreen):
 			"red": (self.close, _("Close")),
 			"green": (self.askTown, _("Select the town")),
 			"yellow": (self.changeView, _("Change between the large and the compact view")),
-			"menu": (self.askTown, _("Select the town")),
+			"menu": (self.openSetup, _("Settings")),
 			"info": (self.showAbout, _("About Yahoo Weather"))
 		}, prio=-1, description=_("Yahoo Weather"))
 		self.onLayoutFinish.append(self.layoutFinished)
@@ -161,8 +165,23 @@ class YahooWeather(Screen, HelpableScreen):
 
 	def closed(self):
 		self.request = 0
+		self.refreshTimer.stop()
+		self.refreshTimer.callback.remove(self.refresh)
+
+	def startTimer(self):
+		minutes = int(config.plugins.YahooWeather.refresh.value)
+		if minutes:
+			self.refreshTimer.start(minutes * 60000, True)
+		else:
+			self.refreshTimer.stop()
+
+	def refresh(self):
+		if self.execing and not self.loading:  # Not while the user selects a town.
+			self.loadWeather()
+		self.startTimer()
 
 	def layoutFinished(self):
+		self.startTimer()
 		if self.weather:
 			self.showWeather()
 		else:
@@ -174,6 +193,7 @@ class YahooWeather(Screen, HelpableScreen):
 
 		def finished(result):
 			if request == self.request:
+				self.loading = False
 				callback(result)
 
 		def failed(failure):
@@ -182,6 +202,7 @@ class YahooWeather(Screen, HelpableScreen):
 			self.error = _("Yahoo could not be reached.") if offline else _("Yahoo sent no usable data.")
 			finished(None)
 
+		self.loading = True
 		self["status"].setText(_("Retrieving data ..."))
 		deferToThread(function, argument).addCallbacks(finished, failed)
 
@@ -241,6 +262,19 @@ class YahooWeather(Screen, HelpableScreen):
 	def showAbout(self):
 		from .about import YahooWeatherAbout  # Only loaded when it is opened.
 		self.session.open(YahooWeatherAbout)
+
+	# Settings.
+
+	def openSetup(self):
+		from .settings import YahooWeatherSetup  # Only loaded when it is opened.
+		units = config.plugins.YahooWeather.units.value
+
+		def closed(*args):
+			self.startTimer()
+			if units != config.plugins.YahooWeather.units.value:
+				self.loadWeather()
+
+		self.session.openWithCallback(closed, YahooWeatherSetup)
 
 	# Selection of the town.
 

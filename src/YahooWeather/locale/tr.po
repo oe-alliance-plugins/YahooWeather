@@ -13,10 +13,23 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
+#, python-format
+msgid "%s minutes"
+msgstr ""
+
 msgid "About Yahoo Weather"
 msgstr ""
 
 msgid "Authors"
+msgstr ""
+
+msgid "Automatic update"
+msgstr ""
+
+msgid "By language"
+msgstr ""
+
+msgid "Cancel"
 msgstr ""
 
 msgid "Change between the large and the compact view"
@@ -64,6 +77,9 @@ msgstr ""
 msgid "Large view"
 msgstr ""
 
+msgid "Last used"
+msgstr ""
+
 msgid "License"
 msgstr ""
 
@@ -77,6 +93,9 @@ msgid "Mostly sunny"
 msgstr "çoğunlukla Güneşli"
 
 msgid "No town found."
+msgstr ""
+
+msgid "Off"
 msgstr ""
 
 msgid "Overcast"
@@ -100,6 +119,9 @@ msgstr ""
 msgid "Retrieving data ..."
 msgstr ""
 
+msgid "Save"
+msgstr ""
+
 msgid "Scattered showers"
 msgstr ""
 
@@ -110,6 +132,12 @@ msgid "Select the town"
 msgstr ""
 
 msgid "Select your town with the green key."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Show in the extensions menu"
 msgstr ""
 
 msgid "Showers"
@@ -157,11 +185,17 @@ msgstr ""
 msgid "UV index"
 msgstr ""
 
+msgid "Units"
+msgstr ""
+
 #, python-format
 msgid "Updated: %s"
 msgstr ""
 
 msgid "Version"
+msgstr ""
+
+msgid "View at the start"
 msgstr ""
 
 msgid "Visibility"
@@ -181,6 +215,9 @@ msgstr ""
 
 msgid "Yahoo Weather"
 msgstr "Yahoo Hava Durumu"
+
+msgid "Yahoo Weather settings"
+msgstr ""
 
 msgid "Yahoo could not be reached."
 msgstr ""

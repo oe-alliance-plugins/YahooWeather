@@ -13,11 +13,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+#, python-format
+msgid "%s minutes"
+msgstr "%s Minuten"
+
 msgid "About Yahoo Weather"
 msgstr "Über Yahoo Wetter"
 
 msgid "Authors"
 msgstr "Autoren"
+
+msgid "Automatic update"
+msgstr "Automatische Aktualisierung"
+
+msgid "By language"
+msgstr "Nach Sprache"
+
+msgid "Cancel"
+msgstr "Abbrechen"
 
 msgid "Change between the large and the compact view"
 msgstr "Zwischen großer und kompakter Ansicht wechseln"
@@ -64,6 +77,9 @@ msgstr "Zeitweise bewölkt"
 msgid "Large view"
 msgstr "Groß"
 
+msgid "Last used"
+msgstr "Zuletzt verwendet"
+
 msgid "License"
 msgstr "Lizenz"
 
@@ -78,6 +94,9 @@ msgstr "Meist sonnig"
 
 msgid "No town found."
 msgstr "Kein Ort gefunden."
+
+msgid "Off"
+msgstr "Aus"
 
 msgid "Overcast"
 msgstr "Trüb"
@@ -100,6 +119,9 @@ msgstr "Regen und Schnee"
 msgid "Retrieving data ..."
 msgstr "Daten werden geladen ..."
 
+msgid "Save"
+msgstr "Speichern"
+
 msgid "Scattered showers"
 msgstr "Vereinzelte Schauer"
 
@@ -111,6 +133,12 @@ msgstr "Ort auswählen"
 
 msgid "Select your town with the green key."
 msgstr "Ort mit der grünen Taste auswählen."
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Show in the extensions menu"
+msgstr "Im Erweiterungsmenü anzeigen"
 
 msgid "Showers"
 msgstr "Schauer"
@@ -157,12 +185,18 @@ msgstr "Ort oder Postleitzahl:"
 msgid "UV index"
 msgstr "UV-Index"
 
+msgid "Units"
+msgstr "Einheiten"
+
 #, python-format
 msgid "Updated: %s"
 msgstr "Stand: %s"
 
 msgid "Version"
 msgstr "Version"
+
+msgid "View at the start"
+msgstr "Ansicht beim Start"
 
 msgid "Visibility"
 msgstr "Sichtweite"
@@ -181,6 +215,9 @@ msgstr "Windig"
 
 msgid "Yahoo Weather"
 msgstr "Yahoo Wetter"
+
+msgid "Yahoo Weather settings"
+msgstr "Einstellungen Yahoo Wetter"
 
 msgid "Yahoo could not be reached."
 msgstr "Yahoo ist nicht erreichbar."
