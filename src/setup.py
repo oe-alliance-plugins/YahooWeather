@@ -11,6 +11,6 @@ setup(name='enigma2-plugin-extensions-yahooweather',
       description="Weather forecast of Yahoo for 10 days",
       package_dir={pkg: 'YahooWeather'},
       packages=[pkg],
-      package_data={pkg: ["*.png", "icons/*.svg", "locale/*/LC_MESSAGES/*.mo"]},
+      package_data={pkg: ["*.png", "setup.xml", "icons/*.svg", "locale/*/LC_MESSAGES/*.mo"]},
       cmdclass=setup_translate.cmdclass,  # for translation
       )

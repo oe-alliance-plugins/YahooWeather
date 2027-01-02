@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: YahooWeather\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-28 14:59+0100\n"
+"POT-Creation-Date: 2027-01-01 20:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,10 +17,20 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+#, python-format
+msgid "%s minutes"
+msgstr ""
+
 msgid "About Yahoo Weather"
 msgstr ""
 
 msgid "Authors"
+msgstr ""
+
+msgid "Automatic update"
+msgstr ""
+
+msgid "By language"
 msgstr ""
 
 msgid "Change between the large and the compact view"
@@ -68,7 +78,13 @@ msgstr ""
 msgid "Large view"
 msgstr ""
 
+msgid "Last used"
+msgstr ""
+
 msgid "License"
+msgstr ""
+
+msgid "Load the weather again after this time while the plugin is open."
 msgstr ""
 
 msgid "Mostly clear"
@@ -81,6 +97,9 @@ msgid "Mostly sunny"
 msgstr ""
 
 msgid "No town found."
+msgstr ""
+
+msgid "Off"
 msgstr ""
 
 msgid "Overcast"
@@ -116,6 +135,15 @@ msgstr ""
 msgid "Select your town with the green key."
 msgstr ""
 
+msgid "Settings"
+msgstr ""
+
+msgid "Show in the extensions menu *"
+msgstr ""
+
+msgid "Show the plugin in the extensions menu too, not only in the plugin browser."
+msgstr ""
+
 msgid "Showers"
 msgstr ""
 
@@ -143,6 +171,9 @@ msgstr ""
 msgid "Thanks to"
 msgstr ""
 
+msgid "The view that is shown when the plugin is opened."
+msgstr ""
+
 msgid "Thunderstorms"
 msgstr ""
 
@@ -161,11 +192,20 @@ msgstr ""
 msgid "UV index"
 msgstr ""
 
+msgid "Units"
+msgstr ""
+
+msgid "Units of the temperature and the wind. With Fahrenheit or miles the names of the towns are in English."
+msgstr ""
+
 #, python-format
 msgid "Updated: %s"
 msgstr ""
 
 msgid "Version"
+msgstr ""
+
+msgid "View at the start"
 msgstr ""
 
 msgid "Visibility"
@@ -184,6 +224,9 @@ msgid "Windy"
 msgstr ""
 
 msgid "Yahoo Weather"
+msgstr ""
+
+msgid "Yahoo Weather settings"
 msgstr ""
 
 msgid "Yahoo could not be reached."

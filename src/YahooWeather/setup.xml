@@ -1,0 +1,8 @@
+<setupxml>
+	<setup key="YahooWeather" title="Yahoo Weather settings">
+		<item text="View at the start" description="The view that is shown when the plugin is opened.">config.plugins.YahooWeather.startView</item>
+		<item text="Units" description="Units of the temperature and the wind. With Fahrenheit or miles the names of the towns are in English.">config.plugins.YahooWeather.units</item>
+		<item text="Automatic update" description="Load the weather again after this time while the plugin is open.">config.plugins.YahooWeather.refresh</item>
+		<item text="Show in the extensions menu *" description="Show the plugin in the extensions menu too, not only in the plugin browser.">config.plugins.YahooWeather.extensionsMenu</item>
+	</setup>
+</setupxml>

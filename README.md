@@ -16,16 +16,18 @@ Shows the weather of Yahoo: the current weather, the next hours and a forecast f
 
 **Key features**
 - **Large view** and **compact view**, change with the yellow key. One skin per view, scaled by Enigma2 to HD, FHD and WQHD.
-- **Town**: green key or MENU, search by name or postcode.
+- **Town**: green key, search by name or postcode.
+- **Settings**: MENU key, with the view at the start, the units, the automatic update (off, 15, 30 or 60 minutes) and the entry in the extensions menu.
 - **About**: INFO key, with version, license, authors and source of the data.
 - Yahoo mixes up towns with the same name. The plugin compares the coordinates and asks for the postcode when Yahoo shows another town.
-- Texts and units follow the language of the box: German and French come from Yahoo, the others from the translation of the plugin. English (US) uses Fahrenheit and miles, English (UK) Celsius and miles, all others Celsius and kilometres.
+- Texts follow the language of the box: German and French come from Yahoo, the others from the translation of the plugin.
+- Units can be chosen in the settings. By default they follow the language: English (US) uses Fahrenheit and miles, English (UK) Celsius and miles, all others Celsius and kilometres.
 
 Yahoo has shut down its open weather interface. The plugin reads the data in the page weather.yahoo.com, so a change of that page can break it.
 
 **For skinners**
 
-The screens are `YahooWeatherFull`, `YahooWeatherCompact` and `YahooWeatherAbout`, the names of the widgets are at the top of `src/YahooWeather/ui.py` and `about.py`. All widgets are optional.
+The screens are `YahooWeatherFull`, `YahooWeatherCompact`, `YahooWeatherSetup` and `YahooWeatherAbout`, the names of the widgets are at the top of `src/YahooWeather/ui.py`, `settings.py` and `about.py`. All widgets are optional, except `config`, `footnote` and `description` in `YahooWeatherSetup`.
 
 Package: `enigma2-plugin-extensions-yahooweather`
 

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: YahooWeather\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-28 14:59+0100\n"
+"POT-Creation-Date: 2027-01-01 20:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -13,11 +13,21 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+#, python-format
+msgid "%s minutes"
+msgstr "%s minuti"
+
 msgid "About Yahoo Weather"
 msgstr "Informazioni su Yahoo Meteo"
 
 msgid "Authors"
 msgstr "Autori"
+
+msgid "Automatic update"
+msgstr "Aggiornamento automatico"
+
+msgid "By language"
+msgstr "Secondo la lingua"
 
 msgid "Change between the large and the compact view"
 msgstr "Passa dalla vista grande a quella compatta e viceversa"
@@ -64,8 +74,14 @@ msgstr "Nubi intermittenti"
 msgid "Large view"
 msgstr "Vista grande"
 
+msgid "Last used"
+msgstr "Ultima usata"
+
 msgid "License"
 msgstr "Licenza"
+
+msgid "Load the weather again after this time while the plugin is open."
+msgstr "Ricarica il meteo dopo questo intervallo mentre il plugin è aperto."
 
 msgid "Mostly clear"
 msgstr "Prevalentemente sereno"
@@ -78,6 +94,9 @@ msgstr "Prevalentemente soleggiato"
 
 msgid "No town found."
 msgstr "Nessuna città trovata."
+
+msgid "Off"
+msgstr "Disattivato"
 
 msgid "Overcast"
 msgstr "Coperto"
@@ -112,6 +131,15 @@ msgstr "Seleziona la città"
 msgid "Select your town with the green key."
 msgstr "Seleziona la città con il tasto verde."
 
+msgid "Settings"
+msgstr "Impostazioni"
+
+msgid "Show in the extensions menu *"
+msgstr "Mostra nel menu Estensioni *"
+
+msgid "Show the plugin in the extensions menu too, not only in the plugin browser."
+msgstr "Mostra il plugin anche nel menu Estensioni, non solo nell'elenco dei plugin."
+
 msgid "Showers"
 msgstr "Acquazzoni"
 
@@ -139,6 +167,9 @@ msgstr "Tramonto"
 msgid "Thanks to"
 msgstr "Grazie a"
 
+msgid "The view that is shown when the plugin is opened."
+msgstr "La vista mostrata all'apertura del plugin."
+
 msgid "Thunderstorms"
 msgstr "Temporali"
 
@@ -157,12 +188,21 @@ msgstr "Città o CAP:"
 msgid "UV index"
 msgstr "Indice UV"
 
+msgid "Units"
+msgstr "Unità di misura"
+
+msgid "Units of the temperature and the wind. With Fahrenheit or miles the names of the towns are in English."
+msgstr "Unità di temperatura e vento. Con Fahrenheit o miglia i nomi delle città sono in inglese."
+
 #, python-format
 msgid "Updated: %s"
 msgstr "Aggiornato: %s"
 
 msgid "Version"
 msgstr "Versione"
+
+msgid "View at the start"
+msgstr "Vista all'avvio"
 
 msgid "Visibility"
 msgstr "Visibilità"
@@ -181,6 +221,9 @@ msgstr "Ventoso"
 
 msgid "Yahoo Weather"
 msgstr "Yahoo Meteo"
+
+msgid "Yahoo Weather settings"
+msgstr "Impostazioni Yahoo Meteo"
 
 msgid "Yahoo could not be reached."
 msgstr "Impossibile raggiungere Yahoo."

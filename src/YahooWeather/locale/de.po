@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: YahooWeather\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-28 14:59+0100\n"
+"POT-Creation-Date: 2027-01-01 20:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -13,11 +13,21 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+#, python-format
+msgid "%s minutes"
+msgstr "%s Minuten"
+
 msgid "About Yahoo Weather"
 msgstr "Über Yahoo Wetter"
 
 msgid "Authors"
 msgstr "Autoren"
+
+msgid "Automatic update"
+msgstr "Automatische Aktualisierung"
+
+msgid "By language"
+msgstr "Nach Sprache"
 
 msgid "Change between the large and the compact view"
 msgstr "Zwischen großer und kompakter Ansicht wechseln"
@@ -64,8 +74,14 @@ msgstr "Zeitweise bewölkt"
 msgid "Large view"
 msgstr "Groß"
 
+msgid "Last used"
+msgstr "Zuletzt verwendet"
+
 msgid "License"
 msgstr "Lizenz"
+
+msgid "Load the weather again after this time while the plugin is open."
+msgstr "Lädt das Wetter nach dieser Zeit neu, solange das Plugin geöffnet ist."
 
 msgid "Mostly clear"
 msgstr "Meist klar"
@@ -78,6 +94,9 @@ msgstr "Meist sonnig"
 
 msgid "No town found."
 msgstr "Kein Ort gefunden."
+
+msgid "Off"
+msgstr "Aus"
 
 msgid "Overcast"
 msgstr "Trüb"
@@ -112,6 +131,15 @@ msgstr "Ort auswählen"
 msgid "Select your town with the green key."
 msgstr "Ort mit der grünen Taste auswählen."
 
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Show in the extensions menu *"
+msgstr "Im Erweiterungsmenü anzeigen *"
+
+msgid "Show the plugin in the extensions menu too, not only in the plugin browser."
+msgstr "Zeigt das Plugin auch im Erweiterungsmenü, nicht nur in der Plugin-Übersicht."
+
 msgid "Showers"
 msgstr "Schauer"
 
@@ -139,6 +167,9 @@ msgstr "Sonnenuntergang"
 msgid "Thanks to"
 msgstr "Dank an"
 
+msgid "The view that is shown when the plugin is opened."
+msgstr "Die Ansicht, die beim Öffnen des Plugins gezeigt wird."
+
 msgid "Thunderstorms"
 msgstr "Gewitter"
 
@@ -157,12 +188,21 @@ msgstr "Ort oder Postleitzahl:"
 msgid "UV index"
 msgstr "UV-Index"
 
+msgid "Units"
+msgstr "Einheiten"
+
+msgid "Units of the temperature and the wind. With Fahrenheit or miles the names of the towns are in English."
+msgstr "Einheiten für Temperatur und Wind. Mit Fahrenheit oder Meilen sind die Namen der Orte englisch."
+
 #, python-format
 msgid "Updated: %s"
 msgstr "Stand: %s"
 
 msgid "Version"
 msgstr "Version"
+
+msgid "View at the start"
+msgstr "Ansicht beim Start"
 
 msgid "Visibility"
 msgstr "Sichtweite"
@@ -181,6 +221,9 @@ msgstr "Windig"
 
 msgid "Yahoo Weather"
 msgstr "Yahoo Wetter"
+
+msgid "Yahoo Weather settings"
+msgstr "Einstellungen Yahoo Wetter"
 
 msgid "Yahoo could not be reached."
 msgstr "Yahoo ist nicht erreichbar."
