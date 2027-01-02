@@ -27,7 +27,7 @@ Yahoo has shut down its open weather interface. The plugin reads the data in the
 
 **For skinners**
 
-The screens are `YahooWeatherFull`, `YahooWeatherCompact`, `YahooWeatherSetup` and `YahooWeatherAbout`, the names of the widgets are at the top of `src/YahooWeather/ui.py`, `settings.py` and `about.py`. All widgets are optional.
+The screens are `YahooWeatherFull`, `YahooWeatherCompact`, `YahooWeatherSetup` and `YahooWeatherAbout`, the names of the widgets are at the top of `src/YahooWeather/ui.py`, `settings.py` and `about.py`. All widgets are optional, except `config`, `footnote` and `description` in `YahooWeatherSetup`.
 
 Package: `enigma2-plugin-extensions-yahooweather`
 
